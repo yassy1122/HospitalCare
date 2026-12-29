@@ -2,6 +2,8 @@
 
 A full-stack Hospital Management System built for the CS241 Web Development term project at Kohat University of Science and Technology (KUST).
 
+Live Demo: https://hospitalcare-eta.vercel.app
+
 ## Description
 
 HospitalCare helps a hospital manage its patients, doctors, departments and appointments. It has a Node.js and Express.js REST API, a PostgreSQL database, and a responsive frontend built with HTML, CSS, JavaScript and Bootstrap.
@@ -24,6 +26,7 @@ HospitalCare helps a hospital manage its patients, doctors, departments and appo
 - HTML, CSS, JavaScript (fetch API)
 - Bootstrap 5 and Bootstrap Icons
 - dotenv
+- Vercel (hosting) and Neon (online PostgreSQL)
 
 ## Database Tables
 
@@ -102,6 +105,17 @@ node server/server.js
 
 7. Open `http://localhost:3000` in the browser.
 
+## Deployment
+
+The app is deployed on Vercel and uses a Neon PostgreSQL database.
+
+1. Create a Neon project and run the same table SQL in the Neon SQL Editor.
+2. Push the code to GitHub and import the repository in Vercel.
+3. Add an environment variable named `DATABASE_URL` with the Neon connection string.
+4. Click Deploy. Vercel redeploys automatically on every push.
+
+When `DATABASE_URL` is set, the app uses it. Otherwise it uses the local `.env` values.
+
 ## Folder Structure
 
 ```
@@ -110,6 +124,7 @@ HospitalCare
 ├── server       (server.js)
 ├── routes       (API routes)
 ├── public       (frontend: HTML, CSS, JS)
+├── vercel.json  (Vercel settings)
 ├── .env         (not uploaded to GitHub)
 └── package.json
 ```
